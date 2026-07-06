@@ -1,0 +1,1 @@
+206.62.107.0/24,MX,MX-QUE,Corregidora,76924
